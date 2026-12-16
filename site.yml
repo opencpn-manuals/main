@@ -226,6 +226,11 @@ content:
     - url: https://github.com/TwoCanPlugIn/Demo.git
       start_path: manual
 
+    - url: https://github.com/xanderburchartz/navico_autopilot_pi
+      start_path: manual
+      branches: main
+
+
 antora:
   extensions:
     - '@antora/lunr-extension'
