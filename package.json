@@ -20,8 +20,8 @@
   },
   "homepage": "https://github.com/leamas/manuals-v2#readme",
   "devDependencies": {
-    "@antora/cli": "3.1.7",
-    "npm": "10.3.0"
+    "@antora/cli": "^3.2.3",
+    "npm": "^10.9.11"
   },
   "dependencies": {
     "@antora/logger": "^3.1.7",
