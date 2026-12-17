@@ -10,10 +10,10 @@ content:
     - master
     - main
   sources:
-    - url: .
+    - url: ./..
       branches: HEAD
       start_paths:
-        - .
+        - manual
         - plugins-manual
       edit_url: ~
 

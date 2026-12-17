@@ -1,3 +1,12 @@
+## Contents
+
+  - Top directory is mostly npm stuff
+  - The manual/ directory is the "main" manual
+  - The plugins-manual/ directory is the central part of the
+    plugins manual (actual contents is in plugins).
+  - The ci/ directory contains build scripts used by
+    Github Actions
+
 ## Building the main manual
 
 The manual can be built locally or published on Github Pages
