@@ -1,0 +1,9 @@
+= Beta Plugins
+
+include::partial$nav-beta.adoc[]
+
+====================================================
+
+Main plugins found here: xref:opencpn-plugins::index.adoc[Main plugins]
+
+====================================================

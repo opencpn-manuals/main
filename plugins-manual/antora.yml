@@ -1,0 +1,5 @@
+name: opencpn-plugins
+title: OpenCPN Plugins
+version: ~
+nav:
+  - modules/ROOT/nav.adoc

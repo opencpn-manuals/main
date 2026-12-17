@@ -12,6 +12,9 @@ content:
   sources:
     - url: .
       branches: HEAD
+      start_paths:
+        - .
+        - plugins-manual
       edit_url: ~
 
     - url: https://github.com/opencpn-manuals/development
@@ -29,10 +32,6 @@ content:
 
     - url: https://github.com/Rasbats/managed_plugins
       start_path: manual
-
-    - url: https://github.com/opencpn-manuals/plugins
-      start_paths:
-        - manual/plugins
 
     - url: https://github.com/rgleason/admiralty_tide_tables_pi
       start_path: manual
