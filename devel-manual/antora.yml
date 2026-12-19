@@ -1,0 +1,5 @@
+name: ocpn-dev-manual
+title: OpenCPN Developer Manual
+version: 0.1
+nav: 
+- modules/ROOT/nav.adoc

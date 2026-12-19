@@ -15,9 +15,8 @@ content:
       start_paths:
         - manual
         - plugins-manual
+        - devel-manual
       edit_url: ~
-
-    - url: https://github.com/opencpn-manuals/development
 
     - url: https://github.com/leamas/ocpn-pi-docs.git
 

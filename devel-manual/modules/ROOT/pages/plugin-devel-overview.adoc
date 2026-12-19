@@ -1,0 +1,85 @@
+= Plugin Development Overview
+
+== General
+
+The plugin documentation is focused around maintaining existing
+plugins. The recommended way to create a new plugin is to use
+an existing plugin as starting point and modify it in steps
+rather than to start from scratch.
+
+== API
+
+The plugin API describes how a plugin interacts with the OpenCPN
+core. It is described in the xref:pm-plugin-api-versions.adoc[API Page].
+
+== ABI
+
+OpenCPN is a cross-platform project, and basically every plugin is
+compiled for different platforms. The core OpenCPN evaluates a plugin's
+ABI compatibility in a rather strict way as described in the
+xref:plugin-compat.adoc[ABI compatibility page]. There is also some
+notes on the ABI in the xref:pm-plugin-api-versions.adoc[API Page].
+
+== Dependencies
+
+Plugins should take special steps if depending on libraries besides
+those used by the core OpenCPN. More info on this in
+xref:pm-plugin-dependencies.adoc[Dependencies]
+
+== Deployment
+
+Since 5.4.0 the plugin installer is the main deployment method. An
+overview can be found  xref:pm-overview-deployment.adoc[here]. The
+reference documentation is in the xref:plugin-installer:ROOT:Home.adoc[
+Plugin Installer Site]. Plugins deployed this way are available for user to
+install in the OpenCPN GUI.
+
+In this scheme, plugins are distributed as archives basically containing
+a metadata description, a dynamic library, data files and
+translations. The installer defines the layout of the archive and
+how these files are installed on the client's computer. The exact
+paths involved are described in the
+xref:plugin-installer::Tarballs.adoc[Tarball layout page].
+
+IMPORTANT: Note that all areas described here are owned by the installer
+and must not be modified by the plugin. This includes data files
+and directories created by the installer.
+
+Plugins which need to save configuration and other data uses the configuration
+directory which is described in the
+xref:plugin-installer::Terminology.adoc#_user_config_path[Terminology] page.
+
+== Legacy deployment
+
+Historically, plugins have been distributed as operating system packages.
+From version 5.6.0 this is not longer supported, only the built-in plugin
+installer [above] is used.
+
+== Catalog
+
+For a plugin to be available for end users, it must be included in the catalog.
+The catalog as well as tooling and processes to maintain it is governed by
+the link:https://github.com/opencpn/plugins[catalog project] at github.
+
+== Templates
+
+The PI deployment scheme utilizes a number of services to build and distribute
+plugins. There are two sets of templates available:
+
+  - xref:pm-tp-template.adoc[The testplugin templates]
+  - xref:AlternativeWorkflow::index.adoc[The shipdriver templates]
+
+The deployment for basically all existing plugins is using one of these two
+sets of templates.
+
+== Translations
+
+Core OpenCPN and plugins shares a common translation process based on the
+link:https://en.wikipedia.org/wiki/Gettext[gettext] tools and the
+link:https://crowdin.com/project/opencpn[crowdin] service. The process is
+described in the xref:dm-i18n.adoc[i18n Page]
+
+== Documentation
+
+Hand-on info on creating plugin documentation can be found in the
+xref:opencpn-plugins:authoring:author.adoc[Plugin Manual]
