@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Navico Autopilot :: OpenCPN</title>
+    <link rel="canonical" href="https://opencpn-manuals.github.io/main/navico_autopilot/index.html">
+    <meta name="generator" content="Antora 3.2.3">
+    <link rel="stylesheet" href="../_/css/site.css">
+<link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
+    <script>var uiRootPath = '../_'</script>
+  </head>
+  <body class="article">
+<header class="header">
+  <div class="navbar">
+    <div class="ocpn-logo"> </div>
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://opencpn-manuals.github.io/main">OpenCPN</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#">Home</a>
+       <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">Resources</a>
+          <div class="navbar-dropdown">
+              <a class="navbar-item" href="https://www.opencpn.org/">
+                OpenCPN.org
+              </a>
+              <a class="navbar-item" href="https://github.com/opencpn/OpenCPN">
+                Github Site
+              </a>
+              <a class="navbar-item" href="https://opencpn.org/flyspray/">
+                Bugtracker
+              </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="navico_autopilot" data-version="">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-explore is-active" data-panel="explore">
+  <div class="context">
+    <span class="title">Navico Autopilot</span>
+    <span class="version">default</span>
+  </div>
+  <ul class="components">
+    <li class="component">
+      <a class="title" href="../admiralty/index.html">Admiralty Tide Tables</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../rtlsdr/index.html">AIS RTLsdr USB</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../ais-vd/0.1/index.html">AIS-vd</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../aisradar/index.html">AISradar</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../autopilot-rm/0.1/index.html">Autopilot Raymarine</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../autopilot_route/index.html">Autopilot Route</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../autotrackraymarine/index.html">AutoTrackRaymarine Evo</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../calculator/index.html">Calculator</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../celestial_navigation/index.html">Celestial Navigation</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../chartdldr/index.html">Chart Downloader Manual</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../chartscale/index.html">ChartScale</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../climatology/index.html">Climatology</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../dashboard/index.html">Dashboard</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../dashboard_tactics/index.html">Dashboard Tactics</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../dashboardsk/index.html">DashboardSK</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../debugger/0.1/index.html">Debugger</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../demo_plugin/index.html">Demo Plugin</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../deviation/index.html">Deviation</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../dead_reckoning/index.html">DR</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../e_timer/index.html">e_timer</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../earthexplorer/index.html">EarthExplorer</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../engine-dash/0.1/index.html">EngineDashboard</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../findit/index.html">FindIt</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../frcurrents/index.html">frcurrents</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../gps-odometer/index.html">GPS-Odometer</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../route/index.html">Great Circle Route</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../grib/index.html">Grib Weather Data Plugin</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../javascript/index.html">Javascript Plugin Manual</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../launcher/0.1/index.html">Launcher</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../logbook/index.html">Logbook</a>
+    </li>
+    <li class="component is-current">
+      <a class="title" href="index.html">Navico Autopilot</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../ncdf/index.html">NCDF Tidal Currents</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../nmea_converter/index.html">NMEA Converter</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../nsk/index.html">NSK</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../nv_charts/index.html">nv_charts</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../o-charts/index.html">o-charts</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../objsearch/0.1/index.html">ObjSearch</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../odraw/index.html">Ocpn_Draw</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../oesenc/0.1/index.html">oesenc</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../ocpn-dev-manual/0.1/index.html">OpenCPN Developer Manual</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../manuals/index.html">OpenCPN Manuals</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../opencpn-plugins/index.html">OpenCPN Plugins</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../opencpn-dev/index.html">OpenCPN Programming Manual</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../otcurrent/index.html">oTcurrent</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../otidalplan/index.html">oTidalPlan</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../otidalroute/index.html">oTidalRoute</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../photolayer/index.html">PhotoLayer</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../plots/index.html">Plots</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../plugin-installer/Home.html">Plugin Installer Documentation</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../polar/index.html">Polar</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../projections/0.1/index.html">Projections</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../pypilot/index.html">Pypilot Autopilot</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../race-start/0.1/index.html">RaceStart</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../radar/0.1/index.html">Radar Manual</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../rotationctrl/index.html">Rotation Control</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../s63_vector_charts/0.1/index.html">s63_vector_charts</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../sailawaynmea/index.html">SailawayNMEA</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../sar/index.html">SAR</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../shipdriver/index.html">ShipDriver</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../AlternativeWorkflow/index.html">Shipdriver Managed Workflow for the OpenCPN plugins</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../squiddio/index.html">sQuiddio</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../statusbar/index.html">Statusbar</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../survey/index.html">Survey</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../tactics/index.html">Tactics</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../tidefinder/index.html">TideFinder</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../twocan/0.1/index.html">TwoCan Plugin</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../uktides/index.html">UKtides</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../vfkaps/index.html">VFkaps</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../vdr/index.html">Voyage Data Recorder</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../watchdog/index.html">Watchdog</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../weather_routing/index.html">Weather Routing</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../weatherfax/index.html">WeatherFax</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../windvane/0.1/index.html">Windvane</a>
+    </li>
+    <li class="component">
+      <a class="title" href="../wmm/index.html">WMM magnetic variations</a>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../manuals/index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Navico Autopilot</a></li>
+  </ul>
+</nav>
+  <div class="edit-this-page"><a href="https://github.com/xanderburchartz/navico_autopilot_pi/edit/main/manual/modules/ROOT/pages/index.adoc">Edit this Page</a></div>
+  </div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Navico Autopilot</h1>
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Controls a Navico autopilot computer, B&amp;G or Simrad, directly over
+NMEA 2000.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="_images/panel.png" alt="Autopilot panel">
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_links"><a class="anchor" href="#_links"></a>Links</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Source and test builds: <a href="https://github.com/xanderburchartz/navico_autopilot_pi">GitHub</a></p>
+</li>
+<li>
+<p>Test reports and issues: <a href="https://github.com/xanderburchartz/navico_autopilot_pi/issues">GitHub issues</a></p>
+</li>
+<li>
+<p>Installation: <a href="../opencpn-plugins/misc/plugin-install.html" class="xref page">Plugin Download, Install and Enable</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>The plugin is in OpenCPN&#8217;s Alpha catalog and is being added to the Beta
+catalog. To see it, quit OpenCPN and add
+<code>CatalogExpert=1</code> to the <code>[PlugIns]</code> section of <code>opencpn.conf</code> (on Android
+in <code>Android/data/org.opencpn.opencpn/files</code>). Then choose Options, Plugins,
+<strong>Settings&#8230;&#8203;</strong>, set the catalog channel to <strong>Beta</strong> (or <strong>Alpha</strong>, as long as
+the plugin is not in Beta yet) and update the catalog.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_what_it_does"><a class="anchor" href="#_what_it_does"></a>What it does</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Switches the pilot to Standby, Auto (heading hold), Wind, Nav or No Drift.</p>
+</li>
+<li>
+<p>Changes the course by -10, -1, +1 or +10 degrees. In Wind mode these
+buttons change the wind angle to hold.</p>
+</li>
+<li>
+<p>Shows the pilot mode, the heading and the target heading or wind angle.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>It works with the autopilot computers that take commands from a B&amp;G or
+Simrad pilot keypad over NMEA 2000: NAC-1, NAC-2, NAC-3, AC12 and AC42.
+So far it has been used with a B&amp;G NAC-3.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_requirements"><a class="anchor" href="#_requirements"></a>Requirements</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>OpenCPN 5.14 or later.</p>
+</li>
+<li>
+<p>An NMEA 2000 connection in OpenCPN that can transmit, for example a
+Yacht Devices or Actisense gateway on the network, an Actisense NGT-1 or
+SocketCAN on Linux. The plugin has no CAN driver of its own.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>OpenCPN 5.12 loses every second command on network gateways (Yacht Devices
+RAW, Actisense RAW ASCII), so the plugin needs 5.14 for those.</p>
+</div>
+<div class="paragraph">
+<p>Instead of an NMEA 2000 connection the plugin can also use:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>An NMEA 0183 connection with NMEA 2000 wrapped in $PCDIN or $MXPGN. The
+gateway must pass all PGNs this way. On a ShipModul MiniPlex-3, set
+"$MXPGN" in MPX-Config3 under NMEA 2000 to "all RX and TX". Yacht Devices
+gateways wrap only a few PGNs on NMEA 0183; use their RAW server instead.</p>
+</li>
+<li>
+<p>A Signal K server with <code>signalk-simnet-pilot-state</code> or
+<code>signalk-autopilot</code>. Confirming NAV, the pilot settings and <strong>ACK</strong> are not
+available this way.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_setting_up"><a class="anchor" href="#_setting_up"></a>Setting up</h2>
+<div class="sectionbody">
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Make sure the NMEA 2000 connection exists in Options, Connections, with
+output enabled.</p>
+</li>
+<li>
+<p>Enable the plugin in Options, Plugins.</p>
+</li>
+<li>
+<p>Open its Preferences and choose the connection.</p>
+</li>
+<li>
+<p>The autopilot and the rudder sensor are found automatically; the first
+entry of each list names the one in use. With more than one candidate the
+plugin takes the most likely one (a Navico pilot computer, a rudder
+feedback unit that is not "virtual"). Pick another entry to overrule it.
+Opening the settings asks the devices once for their name and model, so
+give the lists a few seconds to fill.</p>
+</li>
+</ol>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="_images/preferences.png" alt="Preferences">
+</div>
+</div>
+<div class="paragraph">
+<p><strong>Report a problem</strong> opens a new issue on GitHub in the browser, filled in
+with the plugin and OpenCPN version, the system, the kind of connection
+and the plugin&#8217;s last lines from the OpenCPN log. Left out: IP addresses,
+host names, e-mail addresses, tokens, the Signal K server, the chosen
+connection, and user names and folders. Names of routes, boats or devices
+can still be in it. Read it, add what happened, and submit it yourself:
+nothing is sent before that. A GitHub account is needed. When no browser
+opens, the link is copied to the clipboard.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_using_it"><a class="anchor" href="#_using_it"></a>Using it</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The steering wheel button in the toolbar shows and hides the panel. The
+panel always floats; it cannot be docked.</p>
+</div>
+<div class="paragraph">
+<p>The display follows a Navico pilot controller: the heading arc at the top,
+with the set heading (or the bearing to the waypoint) as a triangle, red to
+port and green to starboard; the mode on the left; two values on the right;
+the rudder angle at the bottom.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Mode</th>
+<th class="tableblock halign-left valign-top">Upper value</th>
+<th class="tableblock halign-left valign-top">Lower value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Standby</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Heading</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Boat speed</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">NFU (in standby, a -/+ button held)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rudder angle</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Boat speed</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Auto, No Drift</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Set heading</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Boat speed</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Nav</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Bearing to the waypoint</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Distance to the waypoint</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Wind</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Apparent wind angle</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Set wind angle</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>Headings are shown in the reference the pilot uses, true or magnetic. The
+colours follow OpenCPN&#8217;s day, dusk and night schemes; at night everything is
+dim red.</p>
+</div>
+<div class="paragraph">
+<p>Boat speed is the speed through the water from the log, or the speed over
+ground from OpenCPN; choose it in the settings. Without data it shows
+<code>-.-</code>.</p>
+</div>
+<div class="paragraph">
+<p>STBY works whenever a pilot is selected, also without recent data. The
+other mode buttons need recent data from the pilot. The course buttons work
+in Auto, Wind and No Drift.</p>
+</div>
+<div class="paragraph">
+<p>In standby the course buttons work as on a Triton2: non-follow-up (NFU).
+The rudder moves as long as you hold one of them, -1 and -10 to port, +1 and
++10 to starboard, and stops when you let go. STBY itself is not held. The plugin repeats the command every
+half second while held and sends stop three times on release; it also stops
+when the panel closes or OpenCPN loses focus. So the same button means a
+course change or a rudder movement depending on the mode the pilot last
+reported: just after the pilot went to standby, a press moves the rudder.</p>
+</div>
+<div class="sect2">
+<h3 id="_tack_and_gybe"><a class="anchor" href="#_tack_and_gybe"></a>Tack and gybe</h3>
+<div class="paragraph">
+<p>In Wind mode <strong>TACK</strong> opens a window that asks "Tack?", or "Gybe?" with the
+wind further aft than 90 degrees. <strong>OK</strong> sends the command; the pilot chooses
+the side and mirrors the wind angle. The window closes by itself after 10 seconds. Only
+one such window is open at a time, and the command is only sent if the
+pilot is still in Wind mode when you confirm.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_navigation"><a class="anchor" href="#_navigation"></a>Navigation</h3>
+<div class="paragraph">
+<p>NAV needs a confirmation, as on a pilot controller or MFD. After NAV the
+plugin opens a window "To &lt;waypoint&gt;?" with the bearing the pilot will turn
+to and the seconds left: the pilot waits 10 seconds. <strong>OK</strong> starts navigation,
+<strong>Cancel</strong> leaves the pilot as it was. Confirming on another controller also
+works; the window then closes by itself.</p>
+</div>
+<div class="paragraph">
+<p>In NAV the panel shows the bearing to the waypoint with its name, when the
+plotter sends the names of its route (129285) or OpenCPN navigates itself.
+When OpenCPN arrives at a waypoint or ends a route, the panel says so for
+half a minute.</p>
+</div>
+<div class="paragraph">
+<p>The pilot follows the route or waypoint of the active navigation source on
+the bus, for example the plotter or OpenCPN. Without valid navigation data
+the pilot does not change to NAV and reports "Navigation data missing".</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_autopilot_settings"><a class="anchor" href="#_autopilot_settings"></a>Autopilot settings</h3>
+<div class="paragraph">
+<p>The gear at the top right of the panel opens the settings the pilot computer
+keeps itself. The plugin asks the pilot for each value when the window
+opens, one at a time; a value that stays at <code>&#8230;&#8203;</code> got no answer, <strong>Read
+again</strong> asks once more. Not every pilot answers every request on the first
+try.</p>
+</div>
+<div class="paragraph">
+<p>The window first shows what a Triton2 shows under its autopilot menus:
+<strong>Sailing</strong> (wind mode, tack time, tack angle and manual speed) and the steering profiles
+<strong>Low speed</strong> and <strong>High speed</strong>, each with turn rate, rudder gain, counter
+rudder, autotrim, init rudder, rudder limit, off heading limit, track
+response, track approach angle and course change confirm angle. Off heading
+limit and confirm angle are off at 0, as the tick box on the Triton2. Autotune adjusts the profile in use.</p>
+</div>
+<div class="paragraph">
+<p>The installation settings (boat, drive, rudder) are hidden: press
+<strong>Installation</strong> three times within three seconds to show them. Boat type,
+drive voltage, drive engage and the rudder calibration are shown but cannot
+be changed here: a wrong value there can harm the drive or belongs to the
+commissioning steps on the pilot controller. The control method is not in
+the list.</p>
+</div>
+<div class="paragraph">
+<p><strong>Change</strong> next to a value, or a value in the profile table, asks for the new
+value within a range, asks for confirmation and then sends it. The pilot
+answers with the value it took, which can be rounded to its own resolution;
+the window shows that answer.</p>
+</div>
+<div class="sect3">
+<h4 id="_snapshots"><a class="anchor" href="#_snapshots"></a>Snapshots</h4>
+<div class="paragraph">
+<p>Before the first change in the window the plugin stores the settings as
+they are, a snapshot. <strong>Snapshots&#8230;&#8203;</strong> takes one by hand or lists the stored
+ones. Choosing one shows which values differ from now; after a confirmation
+the plugin sends those back one at a time, after first taking a snapshot of
+the current settings. Only settings the plugin may change are sent back,
+and only those read now: a value not read now is not sent back (read again
+first). A snapshot records which pilot computer it is from (its NAME); going
+back to a snapshot of another pilot computer asks with a warning.
+The snapshots are text files in OpenCPN&#8217;s data folder, under
+<code>plugins/navico_autopilot_pi/snapshots</code>.</p>
+</div>
+<div class="paragraph">
+<p>Apart from NFU, each button press sends one command, with no heartbeat. Every
+command is written to the OpenCPN log with its bytes, on lines starting with
+<code>navico_autopilot_pi:</code>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_messages"><a class="anchor" href="#_messages"></a>Messages</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The panel keeps its messages short, as a pilot display does. What they mean:</p>
+</div>
+<div class="dlist">
+<dl>
+<dt class="hdlist1">No connection</dt>
+<dd>
+<p>No connection is chosen in the plugin settings, and OpenCPN does not have
+exactly one NMEA 2000 connection to use instead.</p>
+</dd>
+<dt class="hdlist1">Connection lost</dt>
+<dd>
+<p>OpenCPN no longer has the connection chosen in the settings (removed or
+disabled). Nothing is sent; the plugin does not switch to another
+connection by itself.</p>
+</dd>
+<dt class="hdlist1">No autopilot</dt>
+<dd>
+<p>No pilot mode reports seen on the chosen connection. Check that the
+connection receives NMEA 2000 data and that the pilot computer is on.</p>
+</dd>
+<dt class="hdlist1">No data</dt>
+<dd>
+<p>The pilot was seen, but has not reported for 10 seconds. Through NMEA 0183
+it can also mean that the gateway does not pass the pilot&#8217;s messages: a
+Yacht Devices gateway wraps only engine, tank and battery PGNs in $PCDIN or
+$MXPGN; use its RAW server as an NMEA 2000 connection instead. Through
+Signal K: the server reports no autopilot state.</p>
+</dd>
+<dt class="hdlist1">No response</dt>
+<dd>
+<p>Within 4 seconds the pilot neither echoed the command nor reported a new
+mode, heading or wind angle. Check that the connection has output enabled.
+Through Signal K: the server reported no change. In the settings window: none
+of the settings requests got an answer (the NAC-3 answers through a Yacht
+Devices gateway; other pilots or gateways may not).</p>
+</dd>
+<dt class="hdlist1">Unconfirmed</dt>
+<dd>
+<p>Through Signal K: the server took the command but did not answer within
+3 seconds. It may have been carried out: look at the panel before pressing
+again, or the command may be given twice. In the settings window: after
+<strong>Change</strong> the pilot did not answer within 3 seconds; read again to check.</p>
+</dd>
+<dt class="hdlist1">UDP: read only</dt>
+<dd>
+<p>The chosen connection is an NMEA 2000 network connection over UDP. OpenCPN
+receives over it but does not transmit
+(<a href="https://github.com/OpenCPN/OpenCPN/issues/5564">OpenCPN#5564</a>): the panel
+shows the pilot, but the buttons do not reach it. Use TCP for the gateway.</p>
+</dd>
+<dt class="hdlist1">Mode not changed</dt>
+<dd>
+<p>The pilot echoed the command but did not follow it within 5 seconds, for
+example NAV without navigation data.</p>
+</dd>
+<dt class="hdlist1">Not in Wind</dt>
+<dd>
+<p>The pilot left Wind mode while the tack window was open; nothing was sent.</p>
+</dd>
+<dt class="hdlist1">Confirm on pilot</dt>
+<dd>
+<p>Through Signal K, NAV cannot be confirmed from the plugin; confirm it on
+the pilot&#8217;s own display.</p>
+</dd>
+<dt class="hdlist1">Not via Signal K</dt>
+<dd>
+<p>This function (for example the pilot settings) is not available through
+Signal K.</p>
+</dd>
+<dt class="hdlist1">NFU not available</dt>
+<dd>
+<p>Non-follow-up through Signal K needs the server plugin
+signalk-simnet-pilot-state.</p>
+</dd>
+<dt class="hdlist1">Server not reachable, Refused (code), No access</dt>
+<dd>
+<p>The Signal K server could not be reached, refused the command with that
+HTTP code, or wants a token: request access in the plugin settings.</p>
+</dd>
+<dt class="hdlist1">Send error</dt>
+<dd>
+<p>OpenCPN could not send the command; the code is in the OpenCPN log.</p>
+</dd>
+<dt class="hdlist1">&lt;waypoint&gt; reached, Route &lt;name&gt; ended</dt>
+<dd>
+<p>OpenCPN arrived at a waypoint or ended its route; shown for half a minute.</p>
+</dd>
+<dt class="hdlist1">Alarm: &#8230;&#8203;</dt>
+<dd>
+<p>An alarm the pilot reports, with its own text, as long as it is active. It also appears once
+under OpenCPN&#8217;s notification bell; an alarm that comes and goes keeps that
+one notification, which is taken back 30 seconds after the pilot stopped
+reporting it. Acknowledging it there does not acknowledge it on the pilot;
+the <strong>ACK</strong> button next to the message does, the way a Triton2 keypad does.
+<strong>ACK</strong> is only shown while the pilot reports an alarm that is not yet
+acknowledged, and not through Signal K.
+The notification is not shown on Android, where the OpenCPN library has none.</p>
+<div class="paragraph">
+<p>"Low boat speed" is a notice, not an alarm: a Triton2 does not show it and
+the pilot keeps sending it after an acknowledgement. The panel shows it as a
+plain line, without "Alarm:", no notification and no <strong>ACK</strong>.</p>
+</div>
+</dd>
+<dt class="hdlist1">Other autopilot!, Autopilot unknown</dt>
+<dd>
+<p>When going back to a snapshot: it was taken from another pilot computer
+(another NAME), or that cannot be checked. Values not read now are skipped
+("3 not read, skipped").</p>
+</dd>
+</dl>
+</div>
+<div class="paragraph">
+<p>The OpenCPN log has every command with its bytes and result and the Signal
+K server&#8217;s answers, on lines starting with <code>navico_autopilot_pi:</code>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_how_it_works"><a class="anchor" href="#_how_it_works"></a>How it works</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The plugin sends PGN 130850, the proprietary command a B&amp;G or Simrad pilot
+keypad uses, and reads the pilot&#8217;s mode, echoes and alarms, the rudder
+angle, the wind and the navigation data. The byte layouts are in the
+<a href="https://github.com/xanderburchartz/navico_autopilot_pi#protocol">README</a>.</p>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p>The source code for this UI is licensed under the terms of the MPL-2.0 license.
+     Sources: https://gitlab.com/leamas/antora-ui-default
+  </p>
+</footer>
+<script src="../_/js/site.js"></script>
+<script async src="../_/js/vendor/highlight.js"></script>
+<script src="../_/js/vendor/lunr.js"></script>
+<script src="../_/js/search-ui.js" id="search-ui-script" data-site-root-path=".." data-snippet-length="100" data-stylesheet="../_/css/search.css"></script>
+<script async src="../search-index.js"></script>
+  </body>
+</html>
